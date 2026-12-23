@@ -47,6 +47,6 @@ public class InventoryController {
 
     @GetMapping(value = "/getProductStockDetails")
     public List<ProductStockDto> getProductDetails(){
-     return  productStockService.getAllProductStockDetails();
+     return productStockService.getAllProductStockDetails();
     }
 }
